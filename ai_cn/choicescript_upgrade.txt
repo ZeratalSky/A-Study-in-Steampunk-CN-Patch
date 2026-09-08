@@ -2,17 +2,16 @@
 *check_purchase adfree
 
 *if choice_purchased_adfree = false
-  [b]Rest of the Game[/b]
+  [b]完整游戏[/b]
 
-  Unlock the rest of the game.
+  解锁游戏的其余内容。
 
   *purchase adfree $6.99 start
 
 *if choice_purchased_everything
-  You're completely upgraded!
+  你已经解锁了全部内容！
 
 *if choice_purchased_adfree
-  [b]Rest of the Game[/b]
+  [b]完整游戏[/b]
 
-  You've paid to unlock the rest of the game.
-
+  你已付费解锁游戏的其余内容。

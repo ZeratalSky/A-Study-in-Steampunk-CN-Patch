@@ -8,12 +8,12 @@ Dr. $!{firstname} $!{initial}. $!{lastname}
   percent medicine 医术
   percent perception 洞察
   
-  opposed_pair Compassionate
+  opposed_pair 仁慈
     怜悯
     务实
-  opposed_pair Conventional 
+  opposed_pair 守序
     传统
     反传统
-  opposed_pair Stealthy
+  opposed_pair 隐匿
     隐匿
     迅捷

@@ -18,18 +18,18 @@ screenshots
 *set stealthy 17
 *set perception 69
 
-"Two men were seen leaving the building at a run just as it exploded behind them," Woodward says. "We caught one; he's unconscious in hospital. I need you to find the other." 
+“有人看到两名男子从楼里冲出来，紧接着建筑就在他们身后爆炸了，”伍德沃德说道，“我们抓到一个，他目前昏迷在医院里。我要你找出另一个。”
 
-Where do you start?
+你从哪里开始调查？
 
 *fake_choice
-	#I look at the scene of the explosion.
+	#我去查看爆炸现场。
 	
-	#I talk with the factory owner, Mr. Merrill.
+	#我去找工厂主美林先生谈谈。
 	
-	#I interview the men who reported seeing the saboteurs flee the scene. 
+	#我询问那些报告看见破坏者逃离现场的人。
 	
-	#I visit the hospital for a look at the first saboteur.
+	#我去医院查看第一个破坏者。
 	
 *comment Screenshot 2
 *script changeBackgroundColor("black")
@@ -47,22 +47,22 @@ Where do you start?
 *set stealthy 55
 *set perception 62
 
-Your friend did indeed begin to recover at that moment, but your father was furious when he learned of your involvement. He warned you that you must never do such a thing again, or let anyone know you could. 
+你的朋友当时的确开始康复，但父亲得知你插手此事后勃然大怒。他警告你，绝不能再做这种事，也绝不能让任何人知道你有这种能力。
 
-You never have. 
+你从未违背过他的告诫。
 
-But Pierce's face is dead-white, his blood gushing between your fingers. Your friend is dying. Maybe you can use your gran's "old gift" healing to save his life.
+可皮尔斯面如死灰，鲜血正从你的指缝间涌出。你的朋友就要死了。也许你能用祖母那种“古老天赋”的治疗力量救他一命。
 
-Do you?
+你要这样做吗？
 
 *fake_choice
-	#Yes. It's the best chance I have of saving him. And no one is here to see, after all.
+	#要。这是救活他的最大希望。况且这里没有别人看见。
 	
-	#No. I am a man of science, and I refuse to rely on that superstitious nonsense. 
+	#不要。我是科学之人，绝不会依赖那套迷信的胡说八道。
 		
-	#No, [i]no,[/i] never. I will not be in any way like my enemies across the battlefield. 
+	#不，[i]绝不[/i]，永远不。我绝不会变得和战场对面的敌人有任何相似之处。
 		
-	#No. I can hear artillery coming closer, but I don't know whose. I won't save him just so he can be captured and tormented again. 
+	#不要。我听见炮火正在逼近，却不知道属于哪一方。我不会救活他，只为让他再次遭到俘虏和折磨。
 	
 	
 *comment Screenshot 3
@@ -81,19 +81,19 @@ Do you?
 *set stealthy 60
 *set perception 66
 
-You emerge from the alleyway maze to a street where gaslight provides a little illumination–and at once spot Finch, partway down the street, back turned to you, moving with his usual catlike grace and listening hard with his head tilted.
+你走出迷宫般的小巷，来到一条被煤气灯稍稍照亮的街道，一眼便看见芬奇。他背对着你走在街道中段，仍是一贯猫一般轻盈的步态，头微微侧着，专注倾听四周动静。
 
-And behind him, a larger, bulkier form looms. Gaslight gleams off the pistol the foreign spy is pointing at Finch's back.
+一个更加高大魁梧的身影出现在他身后。异国间谍正用手枪瞄准芬奇的后背，煤气灯的光在枪身上闪烁。
 
-You have only an instant. What do you do?
+你只有一瞬间。你要怎么做？
 
 *fake_choice
 
-	#I draw the enemy's attention to myself and away from Finch.
+	#我把敌人的注意力引向自己，让他不再盯着芬奇。
 	
-	#I raise my own revolver and drop him where he stands before he can fire. 
+	#我举起自己的转轮手枪，赶在他开枪前将他当场击倒。
 	
-	#I scoop up a convenient chunk of brick and throw it hard. If I can smash the glass of the building opposite, the enemy may be distracted—and will not be reflexively firing at my position.
+	#我抄起手边一块砖头，用力扔出去。如果能砸碎对面建筑的玻璃，敌人或许会分神，也不会下意识朝我的位置开火。
 	
 *comment Screenshot 4
 
@@ -110,14 +110,14 @@ You have only an instant. What do you do?
 *set stealthy 71
 *set perception 42
 	
-You join the team to find Sergeant Danby, also a Goráska veteran, instructing his underlings to bundle up in mufflers and gloves, despite the heat. "All they need is one touch," he warns the constables. "Don't give them the chance."
+你与队伍会合时，发现同样参加过戈拉斯卡战争的丹比警长正命令部下不顾炎热，用围巾和手套把自己裹严实。“他们只要碰到你一下就够了，”他警告众警员，“别给他们机会。”
 
 *fake_choice
 
-	#I strenuously approve. The Sergeant and I exchange the grim nods of veterans who now have a responsibility to protect green soldiers.
+	#我强烈赞同。警长和我神情严肃地互相点头——我们都是如今肩负着保护新兵责任的老兵。
 	
-	#It seems an excessive precaution, but I'm not about to be the man who says so.
+	#这防范似乎有些过头，但我可不打算做那个提出异议的人。
 
-	#"This surely isn't necessary," I say. "Not all sun-worshippers are light-eaters, after all."
+	#“肯定没这个必要，”我说道，“毕竟，不是所有太阳崇拜者都是食光者。”
 
 
