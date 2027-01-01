@@ -1,24 +1,30 @@
-# A Study in Steampunk: Choice by Gaslight (蒸汽朋克研究：煤气灯下的抉择) 简中汉化项目
+# 《蒸汽朋克研究：煤气灯下的选择》简体中文汉化项目
 
-## 📖 项目简介
-本项目为 Hosted Games 出品的互动小说《A Study in Steampunk: Choice by Gaslight》的中文本地化项目。
+## 项目简介
 
-该作由 Heather Albano 编写，总文本量约 27.7 万字。游戏的所有剧情分支与数值判定均由 ChoiceScript 代码驱动。本项目通过自动化工具配合 AI 技术实现了全文本覆盖，并建立此仓库以支持后续的人工翻译润色。
+本项目为 Hosted Games 发行的互动小说《[A Study in Steampunk: Choice by Gaslight](https://store.steampowered.com/app/421630/)》提供 Steam 版简体中文汉化补丁。
 
-- **当前版本**：v0.3（AI 校对修正版）
-- **翻译技术**：基于 Gemini 3 pro 模型进行全文本自动化处理。
-- **项目状态**：已完成全文本 AI 翻译及一轮 AI 校对，后续将由悦子yuezi继续组织人工校对。如有意向加入校对组或发现文本错误，请联系邮箱：wty13208@163.com。如遇补丁程序问题，如卡死，黑屏等，请联系邮箱：zeratalsky@gmail.com或直接在GitHub中提交issue，并附上错误截图
+原作由 Heather Albano 创作，英文原文约 27.7 万词。游戏通过 ChoiceScript 处理剧情分支与数值判定。补丁涵盖正文、选项、游戏内成就和常用界面，并收录 71 则可在当前页面展开的译注。点击「注」即可查看，再点一次即可收起。
 
----
+- **当前版本**　[v1.0 人工校对版](https://github.com/ZeratalSky/A-Study-in-Steampunk-CN-Patch/releases/latest)
+- **翻译技术**　Gemini 3 + GPT 6.3 Astra + 人工翻译
+- **项目状态**　人工校对持续进行中，欢迎参与。
 
-## 🎮 玩家安装说明
-若您仅需安装已发布的汉化补丁：
+## 参与校对与反馈
 
-0. **下载补丁**：点击右侧Releases条目下最新版本的补丁链接，跳转后点击app.asar下载补丁
-1. **定位目录**：在 Steam 库中右键点击游戏 -> 管理 -> 浏览本地文件。进入 resources 文件夹。
-2. **备份原件**：将原始 app.asar 重命名为 app.asar.bak。
-3. **覆盖补丁**：将下载的汉化版 app.asar 放入该目录。
-4. **运行要求**：确保 app.asar 与解包时生成的 app.asar.unpacked 文件夹处于同一级目录下，否则游戏将无法启动。
+- **加入校对或反馈译文问题**　请加入 QQ 群 **1124796461**，或发邮件至 [wty13208@163.com](mailto:wty13208@163.com)。反馈译文时，请尽量附上相关原句或游戏截图。
+- **报告补丁故障**　如遇卡死、黑屏或程序报错，请发邮件至 [zeratalsky@gmail.com](mailto:zeratalsky@gmail.com)，或在 GitHub [提交 Issue](https://github.com/ZeratalSky/A-Study-in-Steampunk-CN-Patch/issues/new)。请附上错误截图，并说明补丁版本及发生问题前的操作。
+
+感谢 [ParaTranz 项目 20863](https://paratranz.cn/projects/20863) 的译者和校对者。协作译文采用 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) 许可，本项目据此修订译文并增补译注。
+
+## 玩家安装说明
+
+1. 从[最新发行版](https://github.com/ZeratalSky/A-Study-in-Steampunk-CN-Patch/releases/latest)下载 `app.asar`。本版可直接安装，无需先装旧版。
+2. 完全退出游戏，备份存档。在 Steam 库中右键点击游戏，依次选择「管理」→「浏览本地文件」。
+3. 打开 `resources` 文件夹，将原有的 `app.asar` 备份到游戏目录外。
+4. 把下载的 `app.asar` 放入 `resources` 并替换原文件。保留同级的 `app.asar.unpacked` 文件夹，随后启动游戏。
+
+如需还原，退出游戏后将备份的 `app.asar` 放回原处。
 
 ---
 
@@ -31,7 +37,7 @@
 │   ├── pack.bat            # 一键封包工具：封装修改后的资源，自动处理二进制依赖
 │   └── convert_all.bat     # 批量处理脚本：一键同步所有场景文本与索引
 ├── /source_en              # 英文原版 .txt 剧情文件（校对基准）
-├── /ai_cn                  # AI 校对修正版 .txt（当前最新版本）
+├── /ai_cn                  # AI 校对阶段的 .txt 底稿
 ├── /manual_cn              # 人工精修版 .txt（人工汉化提交区）
 ├── /images_en              # 原版的图片资源（如标题图、章节题图等）
 ├── /images_cn              # 汉化后的图片资源（如标题图、章节题图等）
